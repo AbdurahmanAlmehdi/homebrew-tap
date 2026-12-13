@@ -1,6 +1,6 @@
 cask "xpath" do
-  version "1.12.6"
-  sha256 "a8b4d066a21f790fa944cb5be3ac977f9c99877998c1345de11897085ca09484"
+  version "1.13.0"
+  sha256 "3f0581c69f9a1b84a4c405f9ec06f7951274a13ab3272978064e6889ff835fbb"
 
   url "https://github.com/AbdurahmanAlmehdi/x-path/releases/download/v#{version}/XPath-#{version}.dmg"
   name "XPath"
