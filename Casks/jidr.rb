@@ -3,8 +3,8 @@
 # release.yml fills in the version and the DMG's checksum (its line in
 # SHA256SUMS.txt) and pushes the result to Casks/jidr.rb in the tap.
 cask "jidr" do
-  version "0.16.0"
-  sha256 "06d27b3cd107949e46d1715ebce4b1bb7e738007de582945a89c5a05a1df8f8f"
+  version "0.16.1"
+  sha256 "330fdb91edf2832dd7e62b954491de5595dfc1bada0a78915d9e1f22c86c4759"
 
   url "https://github.com/jidr-dev/jidr/releases/download/v#{version}/Jidr-#{version}-arm64.dmg"
   name "Jidr"
